@@ -1,0 +1,5 @@
+
+test_id,test_case,input_data,expected_result,actual_result,status,evidence_file
+T01,Normal Input,Valid 24-row dataset (working-data.csv) via dev to main PR,PR passes review and merges cleanly into main,PR #1 passed review and merged cleanly into main,Pass,evidence-T01.png
+T02,Missing Input,Empty duration_seconds cell in RUN-0001 on dev PR diff,PR diff highlights missing cell and change is blocked from main,PR diff highlighted missing cell (,,) and change was blocked from main,Pass,evidence-T02.png
+T03,Branch Protection Check,Direct edit attempt on README.md in protected main branch,GitHub blocks direct commit to main and forces new branch/PR,GitHub blocked direct commit ("You can't commit to main because it is a protected branch"),Pass,evidence-T03.png
